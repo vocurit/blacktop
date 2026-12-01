@@ -1,6 +1,56 @@
 # Blacktop
 
-Blacktop is a Windows graphics and performance tuning project based on VIctory. This repository starts with the v29 source snapshot and launcher. See [the license](LICENSE) and the upstream credit below.
+![Blacktop gameplay preview showing Lucia beside a concrete wall](docs/images/blacktop-v29.png)
+
+Blacktop is a Windows graphics and performance tuning project based on VIctory. This repository starts with the v29 source snapshot and launcher.
+
+## How to run
+
+### 1. Install the build tools
+
+- Windows 10 or 11 (64-bit), an AVX2-capable CPU, and a Direct3D 12 GPU with Shader Model 6.6 and mesh shader support.
+- Git, Rust via `rustup`, and Visual Studio Build Tools with **Desktop development with C++** and a Windows SDK. The checkout pins the Rust toolchain.
+- Your own compatible Series X game files. Keep the full game folder outside the repository.
+
+### 2. Build Blacktop
+
+In PowerShell, run these commands from the folder where you want to clone the repository.
+
+```powershell
+git clone https://github.com/vocurit/blacktop.git
+Set-Location .\blacktop
+cargo build --release --locked -p victory
+```
+
+### 3. Set up the v29 launcher
+
+Put your game files in `C:\Games\victory\game` with `game_scarlett_master.exe` at the top of that folder. `Play-v29.cmd` uses this path by default.
+
+From the `blacktop` folder, run the following after the build succeeds. This copies the v29 executable to the location the launcher expects and installs the baseline settings if you do not already have a settings file there.
+
+```powershell
+$buildDir = '..\stability-build\versions\v29'
+$stateDir = '..\stability-state'
+New-Item -ItemType Directory -Force -Path $buildDir, $stateDir | Out-Null
+Copy-Item .\target\release\victory.exe (Join-Path $buildDir 'victory.exe')
+
+$settings = 'C:\Games\victory\Play-cool_fox-AMD.cmd'
+if (-not (Test-Path -LiteralPath $settings)) {
+    Copy-Item .\tools\amd-tuning\v29-baseline.cmd $settings
+}
+```
+
+### 4. Launch
+
+Close any running `victory.exe` before starting Blacktop from PowerShell.
+
+```powershell
+.\tools\amd-tuning\Play-v29.cmd
+```
+
+The v29 preset uses the Series X profile with a 1440p internal resolution, 4K output, and ray tracing off. Allow time for pipeline warm-up on the first run. Exit with **Alt+F4**. Saves and caches live in `..\stability-state`, and each session writes logs and frame times under `..\stability-state\runs`.
+
+For an alternate game path or the optional FSR and diagnostic modes, see [advanced launch options](#advanced-launch-options).
 
 ## v29 on the Radeon RX 7800 XT
 
@@ -10,7 +60,7 @@ output (`VICTORY_OUTPUT=3840x2160`, `VICTORY_RENDER_SCALE=0.6666667`, `VICTORY_B
 keeping full console-faithful geometry/lighting without ray tracing enabled (`VICTORY_PROBE_RAYS=2`).
 Stable 30 FPS everywhere remains an active goal, **not a finished result**.
 
-### Best builds & how to run (`tools\amd-tuning`)
+### Build comparisons (`tools\amd-tuning`)
 
 Frozen release executables live in `..\stability-build\versions\N` and write isolated saves,
 caches, and frame traces into `..\stability-state` (never touching `C:\Games\victory` saves or
@@ -29,17 +79,6 @@ quit cleanly with **Alt+F4**. All of them: native `2560x1440` 3D inside a `3840x
 | `tools\amd-tuning\Play-v19.cmd` | v17 + tree-culling LDS fix (most flicker) | Player: `22.8` avg / `9.9` 1% low at `6,693` draws/frame |
 | `tools\amd-tuning\Play-v17.cmd` | Double car door fixed (port 5 on + card windows) | Player: `25.6` avg / `16.6` 1% low at `5,002` draws/frame |
 | `tools\amd-tuning\Play-v13-capture.cmd` | Diagnostics capture launcher (`v13-diag`, press **F9** to dump 3 frames + render targets to `stability-state\captures`) | Diagnostic capture tool |
-
-Build from the Blacktop checkout in PowerShell, then place the executable where the v29 launcher expects it. The sibling `stability-state` directory holds local saves, cache and traces.
-
-```powershell
-cargo build --release --locked -p victory
-New-Item -ItemType Directory -Force ..\stability-build\versions\v29, ..\stability-state | Out-Null
-Copy-Item .\target\release\victory.exe ..\stability-build\versions\v29\victory.exe
-.\tools\amd-tuning\Play-v29.cmd
-```
-
-The launcher also expects the local game setup and settings launcher mentioned above.
 
 ### Fixed vs. open issues (ordered)
 
@@ -71,8 +110,8 @@ into a versioned store that is kept between builds. Ray tracing stays optional
 and off by default. The picture comes after the frame rate: texture pop-in and
 lighting that is too bright or too dark when walking indoors are next in line.
 
-**This repository contains no game files, code or assets.** You need your own
-copy of the game. It is not affiliated with or endorsed by the game's developer
+**You need your own copy of the game.** This repository distributes the layer's
+source code and a gameplay screenshot. It is not affiliated with or endorsed by the game's developer
 or publisher.
 
 ## Where it stands (2026-11-26)
@@ -124,18 +163,18 @@ What is known to be wrong:
   (`victory warm` makes them ahead).
 - Recording a frame in the world makes the title's own watchdog end it.
 
-## How to run it
+## Advanced launch options
 
-You need Windows 10/11 x64, a CPU with AVX2, a Direct3D 12 GPU with shader
-model 6.6 and mesh shaders, Rust (the toolchain is pinned), the MSVC build
-tools, and your own dump of the title.
+The alternative launcher accepts an explicit game path and uses a separate preset
+from `Play-v29.cmd`. Run these commands from the checkout.
 
 ```powershell
-git clone https://github.com/avatarmanz/VIctory-7900XTX
-cd VIctory-7900XTX
-copy victory.example.toml victory.toml      # then set your paths, outside this folder
+if (-not (Test-Path .\victory.toml)) {
+    Copy-Item .\victory.example.toml .\victory.toml
+}
+# Edit [paths] in victory.toml for your setup before launching.
 cargo build --locked --profile diag -p victory --features diagnostics
-scripts\play.ps1 -Exe <path of your copy's executable>
+.\scripts\play.ps1 -Exe 'D:\Games\YourGame\game_scarlett_master.exe'
 ```
 
 `scripts\play.ps1 -Safe` leaves out the newest, faster ways; try it first when
@@ -196,8 +235,7 @@ In short; the reasons and the measurements are in [docs/findings.md](docs/findin
 
 ## Credits
 
-This is a tree of other people's work with more on top. The history is kept, and
-commits taken from elsewhere name the commit and its author.
+Blacktop is based on the work of the projects and contributors listed below.
 
 - **[VIctory](https://github.com/Marvisak/VIctory)** by Marvisak and its
   contributors: the loader, the runtime services, the Direct3D 12 back end and
@@ -219,5 +257,5 @@ commits taken from elsewhere name the commit and its author.
 
 ## License
 
-GPL-3.0-or-later, as VIctory. See [LICENSE](LICENSE); the one file that is not
-covered is named in [docs/asset-policy.md](docs/asset-policy.md).
+GPL-3.0-or-later, as VIctory. See [LICENSE](LICENSE) and the exclusions in
+[docs/asset-policy.md](docs/asset-policy.md).
