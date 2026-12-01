@@ -1,0 +1,87 @@
+﻿2026-11-26 07:31  amd-smooth: 35 seconds of play | average 11.9 fps | low 10% 6.7 fps | worst 2.6 fps | preparing 40.8 ms, copies 14.3 ms / 86 MB a frame
+2026-11-26 07:36  amd-fast: 29 seconds of play | average 12.0 fps | low 10% 6.6 fps | worst 4.7 fps | preparing 40.5 ms, copies 14.7 ms / 93 MB a frame
+2026-11-26 07:49  amd-ab: 42 seconds of play | average 14.2 fps | low 10% 10.7 fps | worst 6.6 fps | preparing 40.6 ms, copies 13.2 ms / 81 MB a frame
+
+Switches on                  Phases Frames Avg fps Slow 10% fps
+-----------                  ------ ------ ------- ------------
+(both off)                        8    916    16.3         13.7
+PLACED_ORDER MANY_CARD_STEPS      8    892    15.8         11.6
+MANY_CARD_STEPS                   7    731    14.8         10.6
+PLACED_ORDER                      7    713    14.5           11
+
+
+
+2026-11-26 07:58  amd-mem: 31 seconds of play | average 12.1 fps | low 10% 8.2 fps | worst 4.1 fps | preparing 43.9 ms, copies 17.7 ms / 93 MB a frame
+amd-mem: memory | least free RAM 1.4 GB | most shared with the card 10.3 GB
+2026-11-26 08:07  amd-fast: 48 seconds of play | average 12.4 fps | low 10% 7.9 fps | worst 4.5 fps | preparing 41.5 ms, copies 16.6 ms / 95 MB a frame
+amd-fast: memory | least free RAM 0.6 GB | most shared with the card 10.3 GB
+2026-11-26 08:14  amd-card: 40 seconds of play | average 14.1 fps | low 10% 9.3 fps | worst 5.8 fps | preparing 39.9 ms, copies 15.9 ms / 94 MB a frame
+amd-card: memory | least free RAM 1.4 GB | most shared with the card 9.6 GB
+2026-11-26 08:22  amd-ram: 13 seconds of play | average 13.2 fps | low 10% 6.3 fps | worst 5.5 fps | preparing 33.1 ms, copies 12.0 ms / 89 MB a frame
+amd-ram: memory | least free RAM 2.9 GB | most shared with the card 9.6 GB
+2026-11-26 08:27  amd-card-release: 18 seconds of play | average 16.2 fps | low 10% 10.3 fps | worst 2.7 fps | preparing 37.7 ms, copies 13.8 ms / 106 MB a frame
+2026-11-26 08:31  amd-card-release: 19 seconds of play | average 15.2 fps | low 10% 8.9 fps | worst 7.3 fps | preparing 37.1 ms, copies 13.3 ms / 89 MB a frame
+2026-11-26 08:39  amd-card: 11 seconds of play | average 11.7 fps | low 10% 7.2 fps | worst 6.3 fps | preparing 44.0 ms, copies 14.4 ms / 86 MB a frame
+amd-card: memory | least free RAM 3.0 GB | most shared with the card 10.3 GB
+2026-11-26 08:44  amd-scratch-release: 15 seconds of play | average 18.5 fps | low 10% 13.6 fps | worst 5.7 fps | preparing 34.9 ms, copies 12.2 ms / 89 MB a frame
+2026-11-26 08:56  amd-idle-release: 26 seconds of play | average 15.4 fps | low 10% 11.1 fps | worst 8.5 fps | preparing 41.3 ms, copies 17.0 ms / 104 MB a frame
+2026-11-26 09:03  amd-prof: 16 seconds of play | average 16.9 fps | low 10% 11.8 fps | worst 2.2 fps | preparing 42.0 ms, copies 18.3 ms / 113 MB a frame
+amd-prof: memory | least free RAM 2.0 GB | most shared with the card 9.6 GB
+2026-11-26 09:12  amd-prof: 25 seconds of play | average 15.2 fps | low 10% 9.7 fps | worst 6.0 fps | preparing 36.8 ms, copies 15.1 ms / 92 MB a frame
+amd-prof: memory | least free RAM 2.0 GB | most shared with the card 9.5 GB
+2026-11-26 09:16  amd-prof: 20 seconds of play | average 15.2 fps | low 10% 11.1 fps | worst 2.4 fps | preparing 43.6 ms, copies 18.0 ms / 96 MB a frame
+amd-prof: memory | least free RAM 2.3 GB | most shared with the card 10.0 GB
+2026-11-26 09:25  amd-prof: 55 seconds of play | average 14.6 fps | low 10% 9.9 fps | worst 6.7 fps | preparing 43.3 ms, copies 17.1 ms / 98 MB a frame
+amd-prof: memory | least free RAM 0.8 GB | most shared with the card 9.8 GB
+2026-11-26 09:36  amd-prof: 52 seconds of play | average 13.9 fps | low 10% 10.3 fps | worst 2.5 fps | preparing 40.9 ms, copies 15.7 ms / 100 MB a frame
+amd-prof: memory | least free RAM 0.9 GB | most shared with the card 9.8 GB
+2026-11-26 09:43  amd-cores-release: 43 seconds of play | average 13.3 fps | low 10% 7.5 fps | worst 6.8 fps | preparing 45.1 ms, copies 17.3 ms / 102 MB a frame
+2026-11-26 09:54  amd-why: 34 seconds of play | average 12.6 fps | low 10% 6.6 fps | worst 3.8 fps | preparing 36.6 ms, copies 13.6 ms / 87 MB a frame
+amd-why: memory | least free RAM 0.6 GB | most shared with the card 9.2 GB
+2026-11-26 10:04  amd-pipes: 33 seconds of play | average 12.2 fps | low 10% 6.5 fps | worst 4.4 fps | preparing 41.1 ms, copies 15.4 ms / 95 MB a frame
+amd-pipes: memory | least free RAM 0.5 GB | most shared with the card 9.5 GB
+2026-11-26 10:09  amd-best-release: 11 seconds of play | average 13.5 fps | low 10% 8.0 fps | worst 4.9 fps | preparing 38.9 ms, copies 14.2 ms / 104 MB a frame
+2026-11-26 10:20  amd-final: 33 seconds of play | average 16.0 fps | low 10% 13.5 fps | worst 6.1 fps | preparing 38.4 ms, copies 11.9 ms / 80 MB a frame
+amd-final: memory | least free RAM 2.6 GB | most shared with the card 9.5 GB
+2026-11-26 10:24  amd-final: 31 seconds of play | average 16.3 fps | low 10% 13.5 fps | worst 7.0 fps | preparing 39.6 ms, copies 13.3 ms / 85 MB a frame
+amd-final: memory | least free RAM 2.5 GB | most shared with the card 9.2 GB
+2026-11-26 10:29  amd-final-release: 28 seconds of play | average 16.4 fps | low 10% 12.8 fps | worst 8.2 fps | preparing 35.9 ms, copies 11.4 ms / 85 MB a frame
+2026-11-26 10:33  amd-scratch-release: 28 seconds of play | average 16.9 fps | low 10% 14.4 fps | worst 3.1 fps | preparing 39.0 ms, copies 11.6 ms / 88 MB a frame
+2026-11-26 10:37  amd-final8: 28 seconds of play | average 15.8 fps | low 10% 13.2 fps | worst 2.9 fps | preparing 41.3 ms, copies 14.2 ms / 97 MB a frame
+amd-final8: memory | least free RAM 4.3 GB | most shared with the card 9.0 GB
+2026-11-26 10:43  amd-final-release-base: 28 seconds of play | average 14.4 fps | low 10% 9.8 fps | worst 5.7 fps | preparing 39.2 ms, copies 12.7 ms / 85 MB a frame
+2026-11-26 10:46  amd-final-release-syncon: 28 seconds of play | average 14.9 fps | low 10% 11.7 fps | worst 4.4 fps | preparing 30.8 ms, copies 13.1 ms / 97 MB a frame
+2026-11-26 10:50  amd-final-release-land4: 28 seconds of play | average 15.9 fps | low 10% 12.6 fps | worst 6.1 fps | preparing 35.4 ms, copies 11.2 ms / 83 MB a frame
+2026-11-26 10:53  amd-final-release-cores1: 28 seconds of play | average 16.1 fps | low 10% 14.2 fps | worst 9.3 fps | preparing 36.3 ms, copies 11.6 ms / 83 MB a frame
+2026-11-26 10:58  amd-final-release-kb64: 28 seconds of play | average 16.3 fps | low 10% 13.9 fps | worst 2.1 fps | preparing 40.2 ms, copies 12.5 ms / 94 MB a frame
+2026-11-26 11:01  amd-final-release-kb64mb3: 28 seconds of play | average 15.9 fps | low 10% 14.2 fps | worst 1.1 fps | preparing 45.6 ms, copies 15.4 ms / 105 MB a frame
+2026-11-26 11:05  amd-final-release-spin50: 28 seconds of play | average 16.1 fps | low 10% 10.9 fps | worst 7.2 fps | preparing 37.5 ms, copies 11.4 ms / 83 MB a frame
+2026-11-26 11:08  amd-final-release-combo: 28 seconds of play | average 16.0 fps | low 10% 13.6 fps | worst 8.1 fps | preparing 38.8 ms, copies 11.8 ms / 87 MB a frame
+2026-11-26 11:12  amd-final-release-xbase: 29 seconds of play | average 14.7 fps | low 10% 9.8 fps | worst 1.2 fps | preparing 43.2 ms, copies 16.0 ms / 120 MB a frame
+2026-11-26 11:15  amd-final-release-sS: 28 seconds of play | average 19.1 fps | low 10% 17.6 fps | worst 15.1 fps | preparing 39.8 ms, copies 15.7 ms / 114 MB a frame
+2026-11-26 11:18  amd-final-release-sSkb64: 29 seconds of play | average 19.3 fps | low 10% 16.7 fps | worst 0.8 fps | preparing 44.9 ms, copies 19.8 ms / 145 MB a frame
+2026-11-26 11:22  amd-final-sSkb64: 28 seconds of play | average 17.6 fps | low 10% 16.6 fps | worst 6.9 fps | preparing 41.7 ms, copies 17.7 ms / 114 MB a frame
+amd-final-sSkb64: memory | least free RAM 6.8 GB | most shared with the card 8.4 GB
+2026-11-26 11:27  amd-prof-sS: 29 seconds of play | average 19.3 fps | low 10% 18.3 fps | worst 6.3 fps | preparing 39.4 ms, copies 17.8 ms / 115 MB a frame
+amd-prof-sS: memory | least free RAM 7.0 GB | most shared with the card 8.1 GB
+2026-11-26 11:31  amd-final-release-sS-a: 28 seconds of play | average 22.1 fps | low 10% 20.1 fps | worst 16.7 fps | preparing 38.5 ms, copies 14.6 ms / 114 MB a frame
+2026-11-26 11:34  amd-final-release-sS-sync-a: 28 seconds of play | average 21.4 fps | low 10% 19.0 fps | worst 16.5 fps | preparing 24.1 ms, copies 12.9 ms / 105 MB a frame
+2026-11-26 11:38  amd-final-release-sS-b: 29 seconds of play | average 20.8 fps | low 10% 19.8 fps | worst 6.2 fps | preparing 36.6 ms, copies 15.2 ms / 113 MB a frame
+2026-11-26 11:41  amd-final-release-sS-sync-b: 29 seconds of play | average 19.9 fps | low 10% 18.4 fps | worst 2.0 fps | preparing 28.2 ms, copies 15.5 ms / 122 MB a frame
+2026-11-26 11:46  amd-final-release-sS-spin-a: 29 seconds of play | average 21.5 fps | low 10% 20.2 fps | worst 4.8 fps | preparing 37.1 ms, copies 15.1 ms / 115 MB a frame
+2026-11-26 11:49  amd-final-release-sS-c: 29 seconds of play | average 21.1 fps | low 10% 20.4 fps | worst 3.2 fps | preparing 37.9 ms, copies 16.3 ms / 123 MB a frame
+2026-11-26 11:53  amd-final-release-sS-spin-b: 29 seconds of play | average 21.5 fps | low 10% 20.0 fps | worst 6.9 fps | preparing 36.3 ms, copies 15.7 ms / 117 MB a frame
+2026-11-26 11:56  amd-final-release-sS-d: 29 seconds of play | average 21.0 fps | low 10% 19.8 fps | worst 5.3 fps | preparing 38.3 ms, copies 15.4 ms / 116 MB a frame
+2026-11-26 12:00  amd-final-release-sS-lc-a: 28 seconds of play | average 22.2 fps | low 10% 20.1 fps | worst 17.7 fps | preparing 38.4 ms, copies 14.3 ms / 112 MB a frame
+2026-11-26 12:04  amd-final-release-sS-cur-a: 29 seconds of play | average 22.7 fps | low 10% 20.0 fps | worst 17.6 fps | preparing 37.2 ms, copies 14.1 ms / 106 MB a frame
+2026-11-26 12:07  amd-final-release-sS-lc-b: 29 seconds of play | average 20.8 fps | low 10% 20.4 fps | worst 2.2 fps | preparing 40.8 ms, copies 15.5 ms / 126 MB a frame
+2026-11-26 12:11  amd-final-release-sS-cur-b: 29 seconds of play | average 21.6 fps | low 10% 20.3 fps | worst 6.1 fps | preparing 36.3 ms, copies 14.8 ms / 116 MB a frame
+2026-11-26 12:15  amd-final-release-sS-ask-a: 29 seconds of play | average 21.4 fps | low 10% 20.3 fps | worst 2.0 fps | preparing 39.6 ms, copies 15.3 ms / 125 MB a frame
+2026-11-26 12:18  amd-final-release-sS-cur-c: 29 seconds of play | average 21.2 fps | low 10% 19.7 fps | worst 1.6 fps | preparing 39.4 ms, copies 17.4 ms / 132 MB a frame
+2026-11-26 12:22  amd-final-release-sS-ask-b: 29 seconds of play | average 21.6 fps | low 10% 20.3 fps | worst 6.9 fps | preparing 35.9 ms, copies 15.7 ms / 118 MB a frame
+2026-11-26 12:25  amd-final-release-sS-cur-d: 29 seconds of play | average 21.5 fps | low 10% 20.0 fps | worst 6.7 fps | preparing 36.5 ms, copies 14.7 ms / 117 MB a frame
+2026-11-26 12:29  amd-final-release-launcher-a: 146 seconds of play | average 21.9 fps | low 10% 20.7 fps | worst 3.8 fps | preparing 0.0 ms, copies 0.0 ms / 0 MB a frame
+2026-11-26 12:33  amd-final-release-launcher-b: 147 seconds of play | average 21.6 fps | low 10% 20.5 fps | worst 5.1 fps | preparing 0.0 ms, copies 0.0 ms / 0 MB a frame
+2026-11-26 12:37  amd-final-release-ahead2-a: 148 seconds of play | average 21.3 fps | low 10% 19.8 fps | worst 4.0 fps | preparing 0.0 ms, copies 0.0 ms / 0 MB a frame
+2026-11-26 12:40  amd-final-release-launcher-c: 97 seconds of play | average 21.0 fps | low 10% 19.3 fps | worst 2.6 fps | preparing 0.0 ms, copies 0.0 ms / 0 MB a frame
+2026-11-26 12:41  amd-final-release-ahead2-b: 35 seconds of play | average 19.9 fps | low 10% 17.5 fps | worst 2.1 fps | preparing 0.0 ms, copies 0.0 ms / 0 MB a frame

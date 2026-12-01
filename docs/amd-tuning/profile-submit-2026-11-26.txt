@@ -1,0 +1,255 @@
+
+=== thread 27544 '': 58625 ms CPU, 11020 samples
+  phases: 3 83%, 2 14%, 0 2%, 1 1%
+  self (where samples sit):
+     75.8%  ntdll.dll
+     15.4%  victory-image-b99f876b74d4a77f.dll+0x4fb0c02
+      1.6%  KERNELBASE.dll
+      1.2%  victory-image-b99f876b74d4a77f.dll+0x4fb0c06
+      1.0%  clap_builder::parser::parser::Parser::match_arg_error
+      0.3%  
+      0.3%  victory-image-b99f876b74d4a77f.dll+0x4fb0bdd
+      0.2%  VCRUNTIME140.dll
+      0.2%  victory_gpu::replay::play::Player::make_masters
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0c03
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4e3b0c6
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4dbf6a4
+      0.1%  ucrtbase.dll
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0be3
+      0.1%  victory_gpu::watch::title_memory_changed
+      0.1%  victory_gpu::replay::play::Player::diverge_draws
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0e90
+      0.1%  alloc::collections::btree::node::NodeRef::search_tree<alloc::collections::btree::node::marker::Mut,tuple$,u32,tuple$ >
+      0.1%  alloc::collections::btree::node::NodeRef::find_leaf_edges_spanning_range
+      0.1%  alloc::collections::btree::node::Handle::insert_recursing<alloc::string::String,tuple$,alloc::alloc::Global,alloc::collections::btree::map::entry::imp
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0bf9
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4da9f19
+      0.1%  victory_gpu::inplace::title_memory_view
+      0.1%  victory_gpu::descriptor::host::Spans::forget
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4e3b0b9
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4dbf698
+      0.0%  std::sys::sync::mutex::futex::Mutex::lock_contended
+      0.0%  victory_gpu::list::thin::Front::hand_over
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4dbf609
+      0.0%  victory_hle::modules::xmem::Shown::forget
+      0.0%  victory_gpu::descriptor::record
+      0.0%  victory_gpu::descriptor::host::HostHeap::queue_texture
+      0.0%  victory_gpu::descriptor::host::HostHeap::note_buffer
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4f6a8dd
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4da9f10
+      0.0%  alloc::vec::Vec::retain
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4dbdeb6
+      0.0%  hashbrown::raw::RawTable::remove_entry
+      0.0%  amdxc64.dll
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4da9996
+  inclusive (on the stack):
+     75.8%  ntdll.dll
+     15.4%  victory-image-b99f876b74d4a77f.dll+0x4fb0c02
+      1.6%  KERNELBASE.dll
+      1.2%  victory-image-b99f876b74d4a77f.dll+0x4fb0c06
+      1.0%  clap_builder::parser::parser::Parser::match_arg_error
+      0.3%  
+      0.3%  victory-image-b99f876b74d4a77f.dll+0x4fb0bdd
+      0.2%  VCRUNTIME140.dll
+      0.2%  victory_gpu::replay::play::Player::make_masters
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0c03
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4e3b0c6
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4dbf6a4
+      0.1%  ucrtbase.dll
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0be3
+      0.1%  victory_gpu::watch::title_memory_changed
+      0.1%  victory_gpu::replay::play::Player::diverge_draws
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0e90
+      0.1%  alloc::collections::btree::node::NodeRef::search_tree<alloc::collections::btree::node::marker::Mut,tuple$,u32,tuple$ >
+      0.1%  alloc::collections::btree::node::NodeRef::find_leaf_edges_spanning_range
+      0.1%  alloc::collections::btree::node::Handle::insert_recursing<alloc::string::String,tuple$,alloc::alloc::Global,alloc::collections::btree::map::entry::imp
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4fb0bf9
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4da9f19
+      0.1%  victory_gpu::inplace::title_memory_view
+      0.1%  victory_gpu::descriptor::host::Spans::forget
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4e3b0b9
+      0.1%  victory-image-b99f876b74d4a77f.dll+0x4dbf698
+      0.0%  std::sys::sync::mutex::futex::Mutex::lock_contended
+      0.0%  victory_gpu::list::thin::Front::hand_over
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4dbf609
+      0.0%  victory_hle::modules::xmem::Shown::forget
+      0.0%  victory_gpu::descriptor::record
+      0.0%  victory_gpu::descriptor::host::HostHeap::queue_texture
+      0.0%  victory_gpu::descriptor::host::HostHeap::note_buffer
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4f6a8dd
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4da9f10
+      0.0%  alloc::vec::Vec::retain
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4dbdeb6
+      0.0%  hashbrown::raw::RawTable::remove_entry
+      0.0%  amdxc64.dll
+      0.0%  victory-image-b99f876b74d4a77f.dll+0x4da9996
+
+=== thread 2968 'victory-submit': 43125 ms CPU, 10839 samples
+  phases: 3 83%, 2 14%, 0 2%, 1 1%
+  self (where samples sit):
+     61.1%  ntdll.dll
+      4.6%  VCRUNTIME140.dll
+      3.8%  victory_safe_copy_at
+      3.6%  amdxc64.dll
+      3.1%  victory_gpu::host::Host::submit
+      2.3%  win32u.dll
+      1.7%  D3D12Core.dll
+      1.1%  victory_gpu::shadow::Shadow::nothing_new
+      1.1%  victory_gpu::texture::digest
+      0.7%  victory_gpu::host::stale_under_flights
+      0.7%  std::sys::sync::mutex::futex::Mutex::lock_contended
+      0.7%  victory_gpu::host::card_steps::plan
+      0.6%  victory_gpu::host::retire_resource
+      0.6%  alloc::collections::btree::node::NodeRef::find_leaf_edges_spanning_range
+      0.5%  alloc::vec::spec_from_iter_nested::impl$0::from_iter<usize,core::iter::adapters::filter::Filter<core::iter::adapters::filter::Filter,victory_gpu::shad
+      0.5%  victory_gpu::host::Host::take_steps
+      0.5%  victory_gpu::host::declared_writes
+      0.5%  hashbrown::raw::RawTable::reserve_rehash<tuple$,alloc::alloc::Global,hashbrown::map::make_hasher::closure_env$0 >
+      0.5%  d3d12.dll
+      0.4%  victory_gpu::shadow::Shadow::merge_under_writes
+      0.4%  victory_gpu::host::blocked_by
+      0.4%  alloc::vec::spec_from_iter_nested::impl$0::from_iter<tuple$,core::iter::adapters::map::Map >
+      0.4%  core::iter::adapters::map::impl$2::fold<tuple$<usize,tuple$<usize,ref$ > >,core::iter::adapters::filter::Filter<core::iter::adapters::enumerate::Enume
+      0.4%  victory_gpu::host::card_steps::holder
+      0.3%  victory_safe_copy_after
+      0.3%  victory_gpu::shadow::joined
+      0.3%  victory_gpu::host::joinable<core::iter::adapters::map::Map >
+      0.3%  victory_gpu::host::card_steps::does_of
+      0.3%  victory_gpu::shadow::word_runs_avx2
+      0.3%  core::slice::sort::unstable::quicksort::quicksort<tuple$,bool (*)(ref$,ref$)>
+      0.3%  victory_gpu::host::card_steps::fill_to
+      0.3%  victory_gpu::host::copy_mapped
+      0.3%  victory_gpu::copystat::impl$0::alloc
+      0.2%  core::ops::function::FnOnce::call_once
+      0.2%  victory_gpu::host::read_blocked
+      0.2%  hashbrown::map::HashMap::insert
+      0.2%  alloc::vec::impl$1::retain::closure$0
+      0.2%  victory_gpu::watch::Journal::note
+      0.2%  hashbrown::raw::RawTable::remove_entry<tuple$,alloc::alloc::Global,hashbrown::map::equivalent_key::closure_env$0 >
+      0.2%  core::slice::sort::shared::smallsort::small_sort_general<tuple$,bool (*)(ref$,ref$)>
+  inclusive (on the stack):
+     99.4%  ntdll.dll
+     97.9%  victory_gpu::queue::behind::Lane::serve
+     97.9%  victory_gpu::queue::behind::started::closure$0::closure$0::closure$0
+     97.9%  core::ops::function::FnOnce::call_once
+     97.8%  core::panic::unwind_safe::impl$25::call_once
+     97.8%  std::sys::backtrace::__rust_begin_short_backtrace
+     97.8%  core::ops::function::FnOnce::call_once<std::thread::lifecycle::spawn_unchecked::closure_env$1,tuple$ >
+     97.7%  KERNEL32.DLL
+     97.7%  std::sys::thread::windows::impl$0::new::thread_start
+     85.0%  victory_gpu::queue::behind::impl$2::go
+     83.5%  victory_gpu::host::Host::execute_parts
+     83.5%  victory_gpu::host::Host::send_late
+     83.2%  victory_gpu::host::Host::submit
+     51.1%  KERNELBASE.dll
+     27.5%  std::sys::sync::condvar::futex::Condvar::wait
+     23.5%  victory_gpu::shadow::wide
+     19.7%  victory_gpu::shadow::wide_each
+     18.1%  alloc::boxed::impl$31::call_once<tuple$,dyn$<core::ops::function::FnOnce<tuple$,assoc$ >,core::marker::Send>,alloc::alloc::Global>
+     11.0%  victory_gpu::host::Batch::update
+     10.9%  victory_gpu::shadow::Shadow::update
+     10.9%  victory_gpu::shadow::Shadow::update_free
+     10.7%  victory_gpu::host::Host::take_steps
+      9.9%  victory_gpu::descriptor::impl$1::drop
+      8.7%  victory_gpu::watch::writes
+      8.5%  D3D12Core.dll
+      8.4%  std::sys::sync::condvar::futex::Condvar::wait_timeout
+      7.5%  std::sys::sync::mutex::futex::Mutex::lock_contended
+      7.3%  amdxc64.dll
+      5.6%  victory_gpu::host::stale_under_flights
+      5.3%  victory_gpu::watch::guards
+      5.2%  victory_gpu::watch::ask_once
+      5.1%  victory_gpu::land::Pool::each
+      4.7%  alloc::vec::Vec::retain<tuple$,alloc::alloc::Global,victory_gpu::host::stale_under_flights::closure_env$1>
+      4.7%  victory_gpu::shadow::Shadow::merge_under_writes
+      4.6%  VCRUNTIME140.dll
+      4.6%  victory_gpu::watch::ask_ahead
+      4.6%  alloc::raw_vec::RawVecInner::finish_grow
+      4.2%  std::thread::local::LocalKey::with<core::cell::RefCell,victory_gpu::watch::kernel_written::closure_env$0,enum2$<core::option::Option<alloc::vec::Vec >
+      4.2%  victory_gpu::copystat::impl$0::realloc
+      3.9%  victory_safe_copy_at
+
+=== thread 2364 'victory-list-0': 34281 ms CPU, 10839 samples
+  phases: 3 83%, 2 14%, 0 2%, 1 1%
+  self (where samples sit):
+     60.0%  ntdll.dll
+      3.8%  amdxc64.dll
+      3.0%  win32u.dll
+      2.7%  d3d12.dll
+      2.6%  victory_gpu::descriptor::view_at
+      2.2%  D3D12Core.dll
+      2.1%  victory_gpu::draw::State::bind
+      1.7%  victory_gpu::host::retire_resource
+      1.4%  std::sys::sync::mutex::futex::Mutex::lock_contended
+      1.3%  std::thread::local::LocalKey::with<core::cell::RefCell<enum2$ >,victory_gpu::descriptor::host::impl$6::make_listed::closure_env$0,enum2$ >
+      1.1%  victory_gpu::shadow::lookup
+      1.0%  victory_gpu::resource::hosted
+      0.8%  victory_gpu::shadow::loose
+      0.7%  VCRUNTIME140.dll
+      0.7%  victory_gpu::descriptor::host::HostHeap::dynamic
+      0.6%  core::array::impl$11::hash
+      0.6%  std::thread::local::LocalKey::with<core::cell::RefCell<alloc::vec::Vec<tuple$,alloc::alloc::Global> >,victory_gpu::shadow::found::closure_env$0,enum2$
+      0.6%  victory_safe_copy_at
+      0.6%  victory_gpu::descriptor::host::HostHeap::keep
+      0.5%  std::time::Instant::now
+      0.5%  alloc::collections::btree::navigate::LeafRange::perform_next_back_checked<alloc::collections::btree::node::marker::Immut,tuple$,victory_gpu::shadow::E
+      0.5%  victory_gpu::descriptor::host::HostHeap::clear_twin
+      0.4%  victory_gpu::host::HostList::defer_refresh
+      0.4%  victory_gpu::host::HostList::transition
+      0.4%  hashbrown::map::HashMap::insert
+      0.4%  victory_gpu::texture::digest
+      0.3%  alloc::collections::btree::node::NodeRef::search_tree<alloc::collections::btree::node::marker::Mut,tuple$,usize,tuple$ >
+      0.3%  victory_gpu::descriptor::host::HostHeap::texture_slots_due
+      0.3%  victory_gpu::descriptor::host::buffer_srv
+      0.3%  alloc::collections::btree::node::NodeRef::search_tree<alloc::collections::btree::node::marker::Mut,tuple$,alloc::collections::btree::set_val::SetValZS
+      0.3%  std::thread::local::LocalKey::with<core::cell::RefCell<alloc::vec::Vec<tuple$,alloc::alloc::Global> >,victory_gpu::shadow::remember::closure_env$0,tup
+      0.3%  victory_gpu::draw::readable
+      0.3%  victory_gpu::draw::State::execute_indirect
+      0.2%  victory_gpu::descriptor::host::HostHeap::mirror
+      0.2%  std::sys::sync::rwlock::futex::RwLock::read_contended
+      0.2%  KERNEL32.DLL
+      0.2%  victory_gpu::copystat::recorded
+      0.2%  victory_gpu::resource::texture_at
+      0.2%  victory_gpu::descriptor::host::note_before
+      0.2%  victory_gpu::list::thin::Recording::run
+  inclusive (on the stack):
+    100.0%  victory_gpu::list::thin::start::closure$1
+    100.0%  core::ops::function::FnOnce::call_once
+     99.9%  std::sys::backtrace::__rust_begin_short_backtrace
+     99.8%  std::thread::lifecycle::spawn_unchecked::closure$1::closure$0
+     99.7%  core::panic::unwind_safe::impl$25::call_once
+     99.7%  std::sys::thread::windows::impl$0::new::thread_start
+     98.8%  KERNEL32.DLL
+     98.6%  ntdll.dll
+     57.6%  KERNELBASE.dll
+     55.2%  victory_gpu::list::thin::Recording::run
+     45.5%  victory_gpu::draw::State::bind
+     45.2%  std::sys::sync::condvar::futex::Condvar::wait
+     32.6%  victory_gpu::draw::State::prepare_for
+     31.5%  victory_gpu::list::execute_indirect
+     31.1%  victory_gpu::draw::State::execute_indirect
+     13.4%  victory_gpu::descriptor::host::HostHeap::make_listed
+     13.2%  std::thread::local::LocalKey::with<core::cell::RefCell<enum2$ >,victory_gpu::descriptor::host::impl$6::make_listed::closure_env$0,enum2$ >
+     11.5%  D3D12Core.dll
+     11.1%  victory_gpu::list::state::dispatch
+     11.1%  victory_gpu::draw::State::dispatch
+     10.0%  victory_gpu::draw::readable
+      9.7%  std::sys::sync::mutex::futex::Mutex::lock_contended
+      5.9%  victory_gpu::draw::State::heap_textures
+      5.6%  victory_gpu::descriptor::host::HostHeap::keep
+      5.5%  amdxc64.dll
+      5.3%  d3d12.dll
+      5.2%  victory_gpu::descriptor::host::HostHeap::mirror
+      5.0%  victory_gpu::host::retire_resource
+      4.6%  victory_gpu::descriptor::host::make_twinned
+      4.4%  victory_gpu::shadow::lookup
+      4.3%  victory_gpu::list::state::dispatch_mesh
+      4.3%  victory_gpu::draw::State::dispatch_mesh
+      3.8%  std::sys::sync::rwlock::futex::RwLock::read_contended
+      3.2%  victory_gpu::descriptor::view_at
+      3.1%  victory_gpu::descriptor::host::buffer_srv
+      3.1%  windows_core::unknown::impl$1::clone
+      3.0%  win32u.dll
+      2.5%  victory_gpu::host::HostList::close
+      2.4%  victory_gpu::list::close
+      2.4%  victory_gpu::descriptor::host::buffer_copy

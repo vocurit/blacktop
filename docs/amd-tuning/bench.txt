@@ -1,0 +1,32 @@
+﻿10:43 amd-final base                      152 s | avg  15.1 | low10  10.0 | median  16.1 | draws  7,424 | 
+10:46 amd-final syncon                    148 s | avg  15.3 | low10  12.8 | median  15.3 | draws  9,908 | VICTORY_HEAP_SYNC_ASIDE=0
+10:50 amd-final land4                     150 s | avg  16.4 | low10  13.4 | median  15.8 | draws  8,515 | VICTORY_LAND_THREADS=
+10:53 amd-final cores1                    148 s | avg  16.2 | low10  13.7 | median  16.3 | draws  8,577 | VICTORY_FAST_CORES=1
+10:58 amd-final kb64                      145 s | avg  16.9 | low10  14.9 | median  16.8 | draws  8,661 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64
+11:01 amd-final kb64mb3                   148 s | avg  16.4 | low10  14.7 | median  15.9 | draws  8,889 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_CARD_BUFFERS_MB=3072
+11:05 amd-final spin50                    150 s | avg  16.5 | low10  12.9 | median  17.0 | draws  7,621 | VICTORY_WIDE_SPIN=50
+11:08 amd-final combo                     149 s | avg  16.2 | low10  14.2 | median  16.0 | draws  7,700 | VICTORY_LAND_THREADS=;VICTORY_FAST_CORES=1
+11:12 amd-final xbase                     147 s | avg  14.9 | low10  11.0 | median  15.8 | draws 10,607 | 
+11:15 amd-final sS                        147 s | avg  19.1 | low10  16.8 | median  19.5 | draws  8,569 | 
+11:18 amd-final sSkb64                    149 s | avg  19.6 | low10  16.8 | median  19.4 | draws  9,051 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64
+11:31 amd-final sS-a                      146 s | avg  22.1 | low10  20.7 | median  22.3 | draws  6,554 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64
+11:34 amd-final sS-sync-a                 145 s | avg  21.4 | low10  19.3 | median  20.7 | draws  5,886 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_HEAP_SYNC_ASIDE=0
+11:38 amd-final sS-b                      147 s | avg  20.9 | low10  19.7 | median  21.0 | draws  8,269 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64
+11:41 amd-final sS-sync-b                 147 s | avg  20.2 | low10  18.5 | median  20.5 | draws  7,472 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_HEAP_SYNC_ASIDE=0
+11:46 amd-final sS-spin-a                 147 s | avg  21.8 | low10  20.1 | median  22.2 | draws  7,496 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200
+11:49 amd-final sS-c                      150 s | avg  21.5 | low10  20.7 | median  21.7 | draws  7,983 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64
+11:53 amd-final sS-spin-b                 147 s | avg  21.6 | low10  19.9 | median  22.0 | draws  8,086 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200
+11:56 amd-final sS-d                      147 s | avg  21.2 | low10  19.8 | median  21.6 | draws  7,233 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64
+12:00 amd-final sS-lc-a                   146 s | avg  22.2 | low10  20.1 | median  22.2 | draws  6,391 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_LAND_THREADS=;VICTORY_FAST_CORES=1
+12:04 amd-final sS-cur-a                  149 s | avg  22.8 | low10  20.5 | median  22.6 | draws  5,354 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200
+12:07 amd-final sS-lc-b                   147 s | avg  21.1 | low10  19.9 | median  21.4 | draws  6,221 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_LAND_THREADS=;VICTORY_FAST_CORES=1
+12:11 amd-final sS-cur-b                  146 s | avg  21.9 | low10  20.8 | median  22.3 | draws  7,652 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200
+12:15 amd-final sS-ask-a                  150 s | avg  21.9 | low10  20.9 | median  22.1 | draws  6,616 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_ASK_EARLY=2
+12:18 amd-final sS-cur-c                  146 s | avg  21.5 | low10  20.2 | median  22.0 | draws  8,029 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200
+12:22 amd-final sS-ask-b                  151 s | avg  22.0 | low10  20.7 | median  22.2 | draws  7,929 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_ASK_EARLY=2
+12:25 amd-final sS-cur-d                  147 s | avg  21.8 | low10  20.4 | median  22.1 | draws  7,746 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200
+12:29 amd-final launcher-a                146 s | avg  21.9 | low10  20.7 | median  22.3 | draws  8,114 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_ASK_EARLY=2;VICTORY_LOG=warn
+12:33 amd-final launcher-b                147 s | avg  21.6 | low10  20.5 | median  21.8 | draws  7,278 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_ASK_EARLY=2;VICTORY_LOG=warn
+12:37 amd-final ahead2-a                  148 s | avg  21.3 | low10  19.8 | median  21.4 | draws  5,929 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_ASK_EARLY=2;VICTORY_LOG=warn;VICTORY_SUBMIT_FRAMES=2;VICTORY_SUBMIT_DEPTH=128
+12:40 amd-final launcher-c                 97 s | avg  21.0 | low10  19.3 | median  21.6 | draws  7,760 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_ASK_EARLY=2;VICTORY_LOG=warn
+12:41 amd-final ahead2-b                   35 s | avg  19.9 | low10  17.5 | median  19.9 | draws  7,255 | VICTORY_CARD_BUFFERS_MIN_MB=;VICTORY_CARD_BUFFERS_MIN_KB=64;VICTORY_WIDE_SPIN=200;VICTORY_ASK_EARLY=2;VICTORY_LOG=warn;VICTORY_SUBMIT_FRAMES=2;VICTORY_SUBMIT_DEPTH=128
